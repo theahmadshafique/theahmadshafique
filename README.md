@@ -12,6 +12,10 @@ An online store for a honey, desi ghee, dates and dry fruits brand, customised e
 
 An online jewellery store and admin panel for a jewellery shop. Live order alerts, staff access levels, health monitoring, automatic encrypted backups and a test suite that runs on every change.
 
+### Cornwall Islamic Foundation (worked on for a client)
+
+An online Islamic school website on WordPress. I worked on parts of it: the navigation bar and footer, a tuition fee calculator, course timetable and calendar sections, and resource pages (Quran surahs, Ahadees, duas and a tasbeeh counter).
+
 ### Live Quran Reading (built for a client) - [livequranreading.com](https://livequranreading.com)
 
 A live platform where children learn the Quran online with verified teachers. It grew from a single academy into a multi-tenant platform: many academies run on the same system, each with its own branding, pricing, students and teachers. It includes live video classes, scheduling, attendance, progress tracking, billing, regional payment gateways, WhatsApp and SMS reminders, an interactive whiteboard and automated backups.
